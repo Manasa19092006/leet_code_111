@@ -6,6 +6,8 @@ class Solution {
             min = Math.min(min, nums[i]);
             max = Math.max(max, nums[i]);
         }
-        return Math.max(0, max - min - 2 * k);
+        if (max - min <= 2 * k)
+            return 0;
+        return max - min - 2 * k;
     }
 }
